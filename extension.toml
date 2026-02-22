@@ -1,0 +1,34 @@
+id = "charlesvhe.hurl"
+name = "Hurl Slash Commands"
+version = "0.1.0"
+schema_version = 1
+authors = ["CharlesHe <charles.v.he@gmail.com>"]
+description = "Hurl syntax highlighting, fast run in editor, slash commands."
+repository = "https://github.com/charlesvhe"
+
+[grammars.hurl]
+repository = "https://github.com/pfeiferj/tree-sitter-hurl.git"
+# v1.7.0
+commit = "597efbd7ce9a814bb058f48eabd055b1d1e12145"
+
+[[capabilities]]
+kind = "process:exec"
+command = "ls"
+args = ["**"]
+
+[[capabilities]]
+kind = "process:exec"
+command = "pwd"
+args = ["**"]
+
+[slash_commands.http-init]
+description = "Init current worktree"
+requires_argument = false
+
+[slash_commands.http-send]
+description = "Send request"
+requires_argument = true
+
+[slash_commands.http-var]
+description = "Manage variables"
+requires_argument = true

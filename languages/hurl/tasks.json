@@ -1,0 +1,7 @@
+[
+  {
+    "label": "hurl fast-test",
+    "command": "hurl -i --from-line=$ZED_ROW --to-line=$ZED_ROW $ZED_FILE",
+    "tags": ["fast-test"]
+  }
+]
